@@ -12,6 +12,9 @@ topics: [lamp, experiment]
 ## What was done
 
 - Wrote the evidence contract below before any experiment code.
+- Built both variants as one page, `lamp.html`, in the git-ignored prototype folder at the root of this task's worktree. Variant and hero are picked before a run; the result screen can swap to the other variant.
+- Bot runs, two rounds. Round 1 used the product doc's numbers: A was close to today's game, B far too hard. Round 2 changed one number, B's burn: 150 seconds instead of 90 from full to 20%. That is the version the owner plays.
+- Choices the product doc leaves open, made for the experiment only: the full lit circle is 200 game pixels wide in radius; the first tower comes at 30 seconds; a tower left far behind moves near again; the healing altar is dropped and the other two stay.
 
 ### Evidence contract
 
@@ -36,16 +39,34 @@ topics: [lamp, experiment]
 
 ## Problems met
 
-None so far.
+- Problem: with the starting numbers, B won far less often than today's game (weak bot 19% against 54%, good bot 56% against 96%).
+  - Status: solved.
+  - How it was solved: slowed B's burn to 150 seconds; both bots are now within 20 points of today's game, as the contract asks.
+- Problem: the app's preview server served the worktree the app made, not this task's, so the page was not found.
+  - Status: solved.
+  - How it was solved: served the prototype folder by itself with the copied `tools/serve.mjs` on another port.
 
 ## Evidence / checks
 
-None yet.
+Bot win rates in place 1, 48 runs each over the same seeds, all eight heroes in turn. Estimates of difficulty only; the margin is about 14 points, less near 100%.
+
+| Bot | Today's game | A | B, round 1 (90 s) | B, round 2 (150 s) |
+|---|---|---|---|---|
+| weak (skill 0.18) | 54% | 58% | 19% | 40% |
+| good (skill 1) | 96% | 90% | 56% | 83% |
+| middling (skill 0.35), measured afterwards | 88% | 83% | not run | 63% |
+
+A is as hard as today's game. B stays harder; the contract asked for the weak and the good bot only, and for the middling one B is 25 points lower. No round 3 was run. In A the lamp was under 40% for 1% to 6% of a run, in B for 4% to 16%.
+
+- The copy with the lamp switched off plays exactly like today's game: 16 of 16 runs identical.
+- Rule tests for both variants (time never puts the lamp out, sight, towers, oil, no hearts): 11 of 11 passed. Today's own rule tests on the copy: 56 of 56 passed. Random play, 15 runs: no crash or stuck state.
+- In the browser: menus and start by real key presses; drag, dash button and ultimate button by simulated touch at phone size; a won run (B) and a lost run (A) played through to the result screen by the bot at high speed; crowded scenes with a dim lamp looked at in places 1 and 4.
+- Not checked: a real phone, a full run by a person, places 2 to 4 by bot, and whether the bot's numbers match a person, since the dark hardly hinders a bot.
 
 ## Still open
 
-The experiment itself.
+The owner's play and answers, then the verdict.
 
 ## Next step
 
-Build both variants in the git-ignored prototype folder, then run the bots.
+The owner plays A and B; then the verdict goes into docs/architecture/prototype/ and the task stops.
