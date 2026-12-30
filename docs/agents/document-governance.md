@@ -136,6 +136,10 @@ Every kind of stable ID has its own letter, and the owner picks it. When a task 
 |---|---|---|
 | Tasks | `CDZ-` | owner, at init |
 | Requirement items (intent) | `R-` | fixed by AGENTS.md |
+| Product decisions | `P-` | owner, 2026-12-30 (CDZ-03) |
+| Hard gates | `H-` | owner, 2026-12-30 (CDZ-03) |
+| Product non-goals | `N-` | owner, 2026-12-30 (CDZ-03) |
+| Screens | `S-` | owner, 2026-12-30 (CDZ-03) |
 
 ## Maintaining agent docs
 
