@@ -13,8 +13,24 @@ topics: [lamp, experiment]
 
 - Wrote the evidence contract below before any experiment code.
 - Built both variants as one page, `lamp.html`, in the git-ignored prototype folder at the root of this task's worktree. Variant and hero are picked before a run; the result screen can swap to the other variant.
-- Bot runs, two rounds. Round 1 used the product doc's numbers: A was close to today's game, B far too hard. Round 2 changed one number, B's burn: 150 seconds instead of 90 from full to 20%. That is the version the owner plays.
+- Bot runs, two rounds. Round 1 used the product doc's numbers: A was close to today's game, B far too hard. Round 2 changed one number, B's burn: 150 seconds instead of 90 from full to 20%. That is the version the owner played first.
+- The owner played and answered (below). At their word, lighting a tower now takes half as long: 1.5 seconds instead of 3, in both variants (round 3).
 - Choices the product doc leaves open, made for the experiment only: the full lit circle is 200 game pixels wide in radius; the first tower comes at 30 seconds; a tower left far behind moves near again; the healing altar is dropped and the other two stay.
+
+### The owner's answers so far
+
+In the owner's words (2026-12-30): "我玩了，游戏节奏笔记紧张，还有就是我选择A，B太难了，还有点灯太久了，时间应该要快一半" (读作：节奏比较紧张).
+
+| The contract asks | Answer |
+|---|---|
+| Was it tense? | yes, fairly tense |
+| A or B? | A; B is too hard |
+| Did any loss feel unfair? | not answered |
+| More than a health bar? | not answered |
+| Enemies, attacks and pickups told apart in the dark? | not answered |
+| At least one run of each finished? | not said |
+
+No verdict yet: the contract's "supports" needs A to be fair and more than a health bar as well.
 
 ### Evidence contract
 
@@ -56,7 +72,9 @@ Bot win rates in place 1, 48 runs each over the same seeds, all eight heroes in 
 | good (skill 1) | 96% | 90% | 56% | 83% |
 | middling (skill 0.35), measured afterwards | 88% | 83% | not run | 63% |
 
-A is as hard as today's game. B stays harder; the contract asked for the weak and the good bot only, and for the middling one B is 25 points lower. No round 3 was run. In A the lamp was under 40% for 1% to 6% of a run, in B for 4% to 16%.
+A is as hard as today's game. B stays harder; the contract asked for the weak and the good bot only, and for the middling one B is 25 points lower. In rounds 1 and 2, in A the lamp was under 40% for 1% to 6% of a run, in B for 4% to 16%.
+
+Round 3, A only, lighting a tower in 1.5 seconds, same 48 seeds: weak bot 52%, middling 88%, good 94%. All within the margin of A before the change, so it did not measurably change the difficulty for a bot. Enemies are called in every 1.5 seconds while a tower is being lit, so a shorter wait also means about one group instead of two. B was not run again.
 
 - The copy with the lamp switched off plays exactly like today's game: 16 of 16 runs identical.
 - Rule tests for both variants (time never puts the lamp out, sight, towers, oil, no hearts): 11 of 11 passed. Today's own rule tests on the copy: 56 of 56 passed. Random play, 15 runs: no crash or stuck state.
@@ -65,8 +83,10 @@ A is as hard as today's game. B stays harder; the contract asked for the weak an
 
 ## Still open
 
-The owner's play and answers, then the verdict.
+- The owner's answers on fairness, health bar and telling things apart in the dark; then the verdict.
+- The owner has not yet played the shorter lighting time.
+- The product doc's starting numbers still say 3 seconds; the new number goes into it as a new decision once the owner approves the draft.
 
 ## Next step
 
-The owner plays A and B; then the verdict goes into docs/architecture/prototype/ and the task stops.
+The owner tries A with the shorter lighting time and answers what is open; then the verdict goes into docs/architecture/prototype/ and the task stops.
