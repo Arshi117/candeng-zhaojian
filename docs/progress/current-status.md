@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-12-30 (CDZ-03: lamp rules approved, waiting for sign-off)
+Updated: 2026-12-30 (CDZ-03 done: lamp rules approved)
 
 This records only the present, not history: at the end of a task, rewrite the affected lines instead of appending. Finished tasks are in the [task index](../plans/task-index.md) and their progress records.
 
@@ -12,7 +12,6 @@ This records only the present, not history: at the end of a task, rewrite the af
 
 ## Waiting on you
 
-- CDZ-03: is it done, or is there more to change? Its branch `claude/cdz-03-product-v1` is not merged.
 - Playing together: wanted, but not in this version (R-29). Its kind (co-op, versus or rankings) and version are still to be decided.
 
 ## Next steps
