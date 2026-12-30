@@ -12,7 +12,7 @@ This records only the present, not history: at the end of a task, rewrite the af
 
 ## Waiting on you
 
-- The lamp experiment ([CDZ-04](2026-12-30-cdz04-lamp-life-experiment.md)): you found variant A tense, fair and more than a health bar, so the lamp rules stand. Approve the two drafts: the conclusion and P-10 (lighting a tower takes 1.5 seconds). It is on the branch `claude/cdz-04-lamp-life-experiment`, not merged.
+- The lamp experiment ([CDZ-04](2026-12-30-cdz04-lamp-life-experiment.md)): you found variant A tense, fair and more than a health bar, so the lamp rules stand. Approve the three drafts: the conclusion, P-10 (lighting a tower takes 1.5 seconds) and hard gate H-10 (it can always be listed on TapTap), which changes H-04 in part. It is on the branch `claude/cdz-04-lamp-life-experiment`, not merged.
 - Playing together: wanted, but not in this version (R-29). Its kind (co-op, versus or rankings) and version are still to be decided.
 
 ## Next steps

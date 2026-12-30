@@ -84,6 +84,8 @@ Round 3, A only, lighting a tower in 1.5 seconds, same 48 seeds: weak bot 52%, m
 ## Still open
 
 - The owner's approval of two drafts, kept in the session's scratchpad and lost if it is cleared: the conclusion (`2026-12-30-lamp-as-life.md`) and P-10, which replaces the 3 seconds in the product doc.
+- The owner's new hard gate (2026-12-30): "再加一条硬门，游戏一定能在taptap上架". Drafted as H-10 in the scratchpad (`h10.md`), waiting for approval because TapTap requires its login and real-name checks, which H-04 forbids today; the draft allows them in the TapTap package only.
+- Found while checking TapTap's content rules: they ban a screen that flashes red all over, and today's game flashes the whole screen red on every hit (`src/40_render.js`, case `hurt`). To be changed when the screens are designed.
 - Whether things can be told apart in the dark was not answered; P-07 and P-08 stay unproven until the mocks.
 - Not said: whether a run of each variant was finished, and whether the shorter lighting time was played.
 
