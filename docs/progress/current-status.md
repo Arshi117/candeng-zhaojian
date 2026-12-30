@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-12-30 (CDZ-04: the owner played and prefers variant A)
+Updated: 2026-12-30 (CDZ-04: the lamp experiment supports P-01; drafts wait for approval)
 
 This records only the present, not history: at the end of a task, rewrite the affected lines instead of appending. Finished tasks are in the [task index](../plans/task-index.md) and their progress records.
 
@@ -12,12 +12,12 @@ This records only the present, not history: at the end of a task, rewrite the af
 
 ## Waiting on you
 
-- The lamp experiment ([CDZ-04](2026-12-30-cdz04-lamp-life-experiment.md)): you chose A and found it tense. Still to answer, after trying the shorter lighting time: is it fair, is it more than a health bar, can things be told apart in the dark. It is on the branch `claude/cdz-04-lamp-life-experiment`, not merged.
+- The lamp experiment ([CDZ-04](2026-12-30-cdz04-lamp-life-experiment.md)): you found variant A tense, fair and more than a health bar, so the lamp rules stand. Approve the two drafts: the conclusion and P-10 (lighting a tower takes 1.5 seconds). It is on the branch `claude/cdz-04-lamp-life-experiment`, not merged.
 - Playing together: wanted, but not in this version (R-29). Its kind (co-op, versus or rankings) and version are still to be decided.
 
 ## Next steps
 
-1. After the owner's remaining answers, write the verdict of the lamp experiment (prototype).
+1. Once approved, write the lamp experiment's conclusion and P-10 into `docs/` (prototype, product-design).
 2. Decide the rest of the product doc: sects and characters, places, realms and the other screens; then finish the mocks of every screen and state until the owner calls them final (product-design).
 3. Only then choose the simplest stack that keeps those promises, in `docs/architecture/` (system-architecture); then scaffold it and add its checks to `scripts/check.py`.
 

@@ -17,20 +17,20 @@ topics: [lamp, experiment]
 - The owner played and answered (below). At their word, lighting a tower now takes half as long: 1.5 seconds instead of 3, in both variants (round 3).
 - Choices the product doc leaves open, made for the experiment only: the full lit circle is 200 game pixels wide in radius; the first tower comes at 30 seconds; a tower left far behind moves near again; the healing altar is dropped and the other two stay.
 
-### The owner's answers so far
+### The owner's answers
 
-In the owner's words (2026-12-30): "我玩了，游戏节奏笔记紧张，还有就是我选择A，B太难了，还有点灯太久了，时间应该要快一半" (读作：节奏比较紧张).
+In the owner's words (2026-12-30): "我玩了，游戏节奏笔记紧张，还有就是我选择A，B太难了，还有点灯太久了，时间应该要快一半" (读作：节奏比较紧张); then "公平，不只是血条".
 
 | The contract asks | Answer |
 |---|---|
 | Was it tense? | yes, fairly tense |
 | A or B? | A; B is too hard |
-| Did any loss feel unfair? | not answered |
-| More than a health bar? | not answered |
+| Did any loss feel unfair? | no, it is fair |
+| More than a health bar? | yes |
 | Enemies, attacks and pickups told apart in the dark? | not answered |
 | At least one run of each finished? | not said |
 
-No verdict yet: the contract's "supports" needs A to be fair and more than a health bar as well.
+By the contract this is "supports": P-01 stays and N-05 stays out. The conclusion and the product decision P-10 (lighting a tower takes 1.5 seconds) are drafts, waiting for the owner's approval.
 
 ### Evidence contract
 
@@ -83,10 +83,10 @@ Round 3, A only, lighting a tower in 1.5 seconds, same 48 seeds: weak bot 52%, m
 
 ## Still open
 
-- The owner's answers on fairness, health bar and telling things apart in the dark; then the verdict.
-- The owner has not yet played the shorter lighting time.
-- The product doc's starting numbers still say 3 seconds; the new number goes into it as a new decision once the owner approves the draft.
+- The owner's approval of two drafts, kept in the session's scratchpad and lost if it is cleared: the conclusion (`2026-12-30-lamp-as-life.md`) and P-10, which replaces the 3 seconds in the product doc.
+- Whether things can be told apart in the dark was not answered; P-07 and P-08 stay unproven until the mocks.
+- Not said: whether a run of each variant was finished, and whether the shorter lighting time was played.
 
 ## Next step
 
-The owner tries A with the shorter lighting time and answers what is open; then the verdict goes into docs/architecture/prototype/ and the task stops.
+After approval, P-10 goes into the product doc and the conclusion into docs/architecture/prototype/ and the task stops.
