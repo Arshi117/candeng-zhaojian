@@ -6,3 +6,4 @@ New task IDs are claimed with `python3 scripts/task_id.py claim --title … --sl
 |---|---|---|---|---|
 | CDZ-01 | Project init (init-project) | `main` | 2026-12-30 | done |
 | CDZ-02 | Intent doc v1 | `claude/cdz-02-intent-v1` | 2026-12-30 | done |
+| CDZ-03 | Product doc v1 | `claude/cdz-03-product-v1` | 2026-12-30 | in progress |
