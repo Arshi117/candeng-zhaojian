@@ -24,7 +24,7 @@ This file holds only red lines and routes. Every detailed rule has one owner bel
 | Running, adding or repairing checks; claiming something works | [validation.md](docs/agents/validation.md) | "checked" means something different each time; claims rest on no evidence |
 | Creating, moving or superseding a document; two documents disagree | [document-governance.md](docs/agents/document-governance.md) | decisions end up in chat or the wrong folder; two docs give two answers |
 | Continuing work or finding history | [current status](docs/progress/current-status.md), then [task index](docs/plans/task-index.md) | work restarts from guesses or old chat |
-| Product, design or code work | `docs/intent/`, then `docs/product/` (none yet) | an unconfirmed guess or a broken promise gets built |
+| Product, design or code work | `docs/intent/`, then `docs/product/` | an unconfirmed guess or a broken promise gets built |
 | Adding or changing any product decision (P-), even one line | run the product-design skill, then [hard gates](docs/agents/document-governance.md) | the hard gates are skipped unnoticed |
 | Choosing a language, framework, platform or service | `docs/architecture/` (none yet) | an accepted decision is silently reversed |
 

@@ -5,7 +5,7 @@ verified: 2026-12-30 (CDZ-01, before the first commit)
 Facts only, each with its source; what is not known yet goes under Unknowns. Rules live in AGENTS.md and the docs it routes to.
 
 ## Identity
-- Project name: 残灯照剑; what it is goes in the first intent doc (source: owner, 2026-12-30)
+- Project name: 残灯照剑; a xianxia survivors game for the browser, described in `docs/intent/` (source: owner, 2026-12-30)
 - Task-ID prefix: `CDZ`, fixed (source: owner's choice, 2026-12-30, CDZ-01)
 
 ## Stack
@@ -29,4 +29,4 @@ Facts only, each with its source; what is not known yet goes under Unknowns. Rul
 - Main path, where these user-level skills are installed: clarify-intent → product-design (product doc) → finished mocks of every screen and state, approved by the owner (product-design, last step; skipped when there is no interface) → system-architecture → code (prototype for what only an experiment can settle). Small changes skip them.
 
 ## Unknowns
-- What exactly to build: no intent doc yet (source: CDZ-01)
+- The sects and characters, places, realms and most screens: not decided yet (source: docs/product/, CDZ-03)
