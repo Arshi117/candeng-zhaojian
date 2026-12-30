@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-12-30 (CDZ-01: project init)
+Updated: 2026-12-30 (CDZ-01 done: project init)
 
 This records only the present, not history: at the end of a task, rewrite the affected lines instead of appending. Finished tasks are in the [task index](../plans/task-index.md) and their progress records.
 
@@ -10,7 +10,7 @@ This records only the present, not history: at the end of a task, rewrite the af
 
 ## Waiting on you
 
-- Whether CDZ-01 is done.
+- Nothing open.
 
 ## Next steps
 

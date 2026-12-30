@@ -1,6 +1,6 @@
 ---
 type: progress
-status: in progress
+status: done
 date: 2026-12-30
 task: CDZ-01
 scope: Project home set up with the init-project skill
@@ -15,8 +15,8 @@ topics: [setup]
 - Task-ID prefix `CDZ`, chosen by the owner.
 - Remote: `origin` https://github.com/Arshi117/candeng-zhaojian, public, chosen by the owner and created with `gh repo create`.
 - Scripts: `scripts/check.py` is the one check command (today it runs the doc check, `scripts/verify_ai_document_authority.py`); `scripts/task_id.py` claims task IDs.
-
 - Pre-existing game (`src/`, `tools/`, `emberdeep.html`, `README.md`, `.claude/launch.json`) committed where it was, on the owner's answer to commit it to the public repo; scanned first, nothing private found.
+- Owner sign-off: "完成了" (2026-12-30).
 
 ## Problems met
 
@@ -24,7 +24,8 @@ None.
 
 ## Evidence / checks
 
-- `python3 scripts/check.py`: run before the first commit.
+- `python3 scripts/check.py`: passed before each commit.
+- The game's own tests were not run for this task; the game files were committed unchanged.
 
 ## Still open
 
