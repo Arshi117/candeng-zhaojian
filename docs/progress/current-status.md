@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-12-30 (CDZ-02: intent v1 confirmed)
+Updated: 2026-12-30 (CDZ-02 done: intent v1 confirmed)
 
 This records only the present, not history: at the end of a task, rewrite the affected lines instead of appending. Finished tasks are in the [task index](../plans/task-index.md) and their progress records.
 
@@ -11,8 +11,7 @@ This records only the present, not history: at the end of a task, rewrite the af
 
 ## Waiting on you
 
-- CDZ-02: is the task done? Its branch `claude/cdz-02-intent-v1` is not merged or pushed.
-- Playing together: wanted, but not in this version (R-29). Tell us if it should be.
+- Playing together: wanted, but not in this version (R-29). Its kind (co-op, versus or rankings) and version are still to be decided.
 
 ## Next steps
 
