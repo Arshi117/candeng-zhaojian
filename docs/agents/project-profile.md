@@ -9,13 +9,14 @@ Facts only, each with its source; what is not known yet goes under Unknowns. Rul
 - Task-ID prefix: `CDZ`, fixed (source: owner's choice, 2026-12-30, CDZ-01)
 
 ## Stack
-- Not chosen; no app code yet. Accepted choices will be in `docs/architecture/` (source: CDZ-01)
+- Not decided for 残灯照剑. Accepted choices will be in `docs/architecture/` (source: CDZ-01)
+- Starting point, made before this project home: a finished dungeon-themed game, 余烬地牢 (Emberdeep), in plain JavaScript, Canvas 2D and WebAudio with no dependencies; `src/` builds into one file, `emberdeep.html` (source: README.md, tools/build.mjs)
 - Repo tools are Python 3 scripts run with `python3` (source: checked 2026-12-30)
 
 ## Commands
 - check (the one entry): `python3 scripts/check.py` (source: scripts/check.py)
 - claim a task ID: `python3 scripts/task_id.py claim --title … --slug … [--branch-prefix …]` (source: scripts/task_id.py)
-- build and test: none until app code exists (source: repo tree 2026-12-30)
+- existing game, build: `node tools/build.mjs`; test: `node --test tools/test.mjs`; not part of the check command yet (source: README.md)
 
 ## Conventions
 - language: owned by [document-governance.md](document-governance.md); commits and branches: owned by [planning.md](planning.md); base branch `main`

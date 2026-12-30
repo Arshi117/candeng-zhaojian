@@ -6,7 +6,7 @@ This records only the present, not history: at the end of a task, rewrite the af
 
 ## Where we are
 
-- Project home set up (CDZ-01): agent rules, task IDs and the doc check. No intent doc, no stack. Remote: `origin` https://github.com/Arshi117/candeng-zhaojian (public).
+- Project home set up (CDZ-01): agent rules, task IDs and the doc check. The owner's direction is a Chinese wuxia theme; no intent doc and no stack decision yet. The existing dungeon-themed game (余烬地牢) is in `src/`, `tools/` and `emberdeep.html` as the starting point, unchanged. Remote: `origin` https://github.com/Arshi117/candeng-zhaojian (public).
 
 ## Waiting on you
 

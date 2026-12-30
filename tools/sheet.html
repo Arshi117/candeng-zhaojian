@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><body style="background:#3a3448;margin:8px;font:11px sans-serif;color:#ddd"><div id=o style="display:flex;flex-wrap:wrap;gap:8px"></div>
+<script src="../src/00_util.js"></script><script src="../src/30_sprites.js"></script><script>
+for(const k in ART){const a=ART[k];const L=new Set(a.rows.map(r=>r.length));const d=document.createElement('div');const c=bake(k,{scale:k.startsWith('i_')?3:4});d.append(c);const s=document.createElement('div');s.textContent=k+(L.size>1?' !!'+[...L]:'');if(L.size>1)s.style.color='#f66';d.append(s);o.append(d)}
+</script>

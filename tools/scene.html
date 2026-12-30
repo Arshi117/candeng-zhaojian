@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#000;overflow:hidden}canvas{display:block;width:100vw;height:100vh;image-rendering:pixelated}</style><canvas id=c></canvas>
+<script src="../src/00_util.js"></script><script src="../src/10_data.js"></script><script src="../src/20_sim.js"></script><script src="../src/21_weapons.js"></script><script src="../src/22_enemies.js"></script><script src="../src/23_ults.js"></script><script src="../src/25_bot.js"></script><script src="../src/30_sprites.js"></script><script src="../src/40_render.js"></script>
+<script>
+// Debug scene: ?stage=0&t=200&char=knight&all=1  runs the bot to time t, then keeps drawing.
+const q=new URLSearchParams(location.search),R=new Renderer(document.getElementById('c'));let bot=new Bot(),G;
+function boot(stage,T,char,all){G=new Game({seed:7,stage,char,view:{w:R.w,h:R.h},shop:all?{hp:5,armor:3,might:5}:{}});R.reset(G);while(G.t<T&&G.mode!='dead'){if(G.mode=='level')G.pick(bot.choose(G));else if(G.mode=='chest')G.closeChest();else{G.step(bot.think(G,1/60),1/60);if(all)G.P.hp=G.S.maxHp}G.ev.length=0}}
+function frame(n=1){for(let i=0;i<n;i++){if(G.mode=='level')G.pick(bot.choose(G));else if(G.mode=='chest')G.closeChest();else G.step(bot.think(G,1/60),1/60);for(const e of G.ev)R.on(e);G.ev.length=0;R.update(1/60)}R.draw()}
+boot(+q.get('stage')||0,+q.get('t')||20,q.get('char')||'knight',q.get('all'));frame(20);
+</script>

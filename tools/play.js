@@ -1,0 +1,3 @@
+// Pasted into the page (with #debug) to drive it quickly during manual checks.
+document.head.insertAdjacentHTML('beforeend', '<style>*{animation:none!important;transition:none!important}</style>');
+window.play = (sec, god) => { const A = app; A.R.draw = () => {}; for (let i = 0; i < sec * 60; i++) { const G = A.game; if (A.ui.screen === 'level') A.pick(A.bot.choose(G)); else if (A.ui.screen === 'chest') { A.ui.lockT = 0; A.closeChest(); } else if (A.ui.screen) break; const b = A.bot.think(G, 1 / 60); A.input.read = () => b; if (god) G.P.hp = G.S.maxHp; A.advance(1 / 60); } delete A.R.draw; A.R.draw(); return [app.game.t, app.game.mode, app.ui.screen, app.game.enemies.length]; };

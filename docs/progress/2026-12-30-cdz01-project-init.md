@@ -16,6 +16,8 @@ topics: [setup]
 - Remote: `origin` https://github.com/Arshi117/candeng-zhaojian, public, chosen by the owner and created with `gh repo create`.
 - Scripts: `scripts/check.py` is the one check command (today it runs the doc check, `scripts/verify_ai_document_authority.py`); `scripts/task_id.py` claims task IDs.
 
+- Pre-existing game (`src/`, `tools/`, `emberdeep.html`, `README.md`, `.claude/launch.json`) committed where it was, on the owner's answer to commit it to the public repo; scanned first, nothing private found.
+
 ## Problems met
 
 None.
