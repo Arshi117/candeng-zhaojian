@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-12-30 (CDZ-04: the lamp experiment supports P-01; H-10 and P-10 approved)
+Updated: 2026-12-30 (CDZ-04 done: the lamp experiment supports P-01; H-10 and P-10 approved)
 
 This records only the present, not history: at the end of a task, rewrite the affected lines instead of appending. Finished tasks are in the [task index](../plans/task-index.md) and their progress records.
 
@@ -12,7 +12,6 @@ This records only the present, not history: at the end of a task, rewrite the af
 
 ## Waiting on you
 
-- Sign-off of [CDZ-04](2026-12-30-cdz04-lamp-life-experiment.md), the lamp experiment. It is on the branch `claude/cdz-04-lamp-life-experiment`, not merged.
 - Playing together: wanted, but not in this version (R-29). Its kind (co-op, versus or rankings) and version are still to be decided.
 
 ## Next steps

@@ -1,6 +1,6 @@
 ---
 type: progress
-status: in progress
+status: done
 date: 2026-12-30
 task: CDZ-04
 scope: A throwaway experiment on whether the lamp as the hero's life is tense, fair and more than a health bar
@@ -21,6 +21,7 @@ topics: [lamp, experiment]
   - the experiment's [conclusion](../architecture/prototype/2026-12-30-lamp-as-life.md), verdict supports;
   - [P-10](../product/2026-12-30-product-v1.md): lighting a tower takes about 1.5 seconds, replacing the 3 seconds;
   - hard gate H-10: the game can always be listed on TapTap, as an open trial. Asked for by the owner: "再加一条硬门，游戏一定能在taptap上架". TapTap requires its login and real-name checks, so H-04 now allows those in the TapTap package only.
+- Owner sign-off: "CDZ-04 完成" (2026-12-30).
 
 ### The owner's answers
 
@@ -94,4 +95,4 @@ Round 3, A only, lighting a tower in 1.5 seconds, same 48 seeds: weak bot 52%, m
 
 ## Next step
 
-The owner's sign-off. After that the rest of the product doc: sects and characters, places, realms and the other screens (product-design).
+The rest of the product doc: sects and characters, places, realms and the other screens (product-design).
