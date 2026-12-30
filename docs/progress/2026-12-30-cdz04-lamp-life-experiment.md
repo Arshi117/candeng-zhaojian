@@ -17,6 +17,11 @@ topics: [lamp, experiment]
 - The owner played and answered (below). At their word, lighting a tower now takes half as long: 1.5 seconds instead of 3, in both variants (round 3).
 - Choices the product doc leaves open, made for the experiment only: the full lit circle is 200 game pixels wide in radius; the first tower comes at 30 seconds; a tower left far behind moves near again; the healing altar is dropped and the other two stay.
 
+- Written after the owner's approval on 2026-12-30 ("批准，全部写入", said of the conclusion, P-10 and H-10 with its change to H-04):
+  - the experiment's [conclusion](../architecture/prototype/2026-12-30-lamp-as-life.md), verdict supports;
+  - [P-10](../product/2026-12-30-product-v1.md): lighting a tower takes about 1.5 seconds, replacing the 3 seconds;
+  - hard gate H-10: the game can always be listed on TapTap, as an open trial. Asked for by the owner: "再加一条硬门，游戏一定能在taptap上架". TapTap requires its login and real-name checks, so H-04 now allows those in the TapTap package only.
+
 ### The owner's answers
 
 In the owner's words (2026-12-30): "我玩了，游戏节奏笔记紧张，还有就是我选择A，B太难了，还有点灯太久了，时间应该要快一半" (读作：节奏比较紧张); then "公平，不只是血条".
@@ -30,7 +35,7 @@ In the owner's words (2026-12-30): "我玩了，游戏节奏笔记紧张，还�
 | Enemies, attacks and pickups told apart in the dark? | not answered |
 | At least one run of each finished? | not said |
 
-By the contract this is "supports": P-01 stays and N-05 stays out. The conclusion and the product decision P-10 (lighting a tower takes 1.5 seconds) are drafts, waiting for the owner's approval.
+By the contract this is "supports": P-01 stays and N-05 stays out. The conclusion is in [Lamp as life](../architecture/prototype/2026-12-30-lamp-as-life.md).
 
 ### Evidence contract
 
@@ -83,12 +88,10 @@ Round 3, A only, lighting a tower in 1.5 seconds, same 48 seeds: weak bot 52%, m
 
 ## Still open
 
-- The owner's approval of two drafts, kept in the session's scratchpad and lost if it is cleared: the conclusion (`2026-12-30-lamp-as-life.md`) and P-10, which replaces the 3 seconds in the product doc.
-- The owner's new hard gate (2026-12-30): "再加一条硬门，游戏一定能在taptap上架". Drafted as H-10 in the scratchpad (`h10.md`), waiting for approval because TapTap requires its login and real-name checks, which H-04 forbids today; the draft allows them in the TapTap package only.
 - Found while checking TapTap's content rules: they ban a screen that flashes red all over, and today's game flashes the whole screen red on every hit (`src/40_render.js`, case `hurt`). To be changed when the screens are designed.
 - Whether things can be told apart in the dark was not answered; P-07 and P-08 stay unproven until the mocks.
 - Not said: whether a run of each variant was finished, and whether the shorter lighting time was played.
 
 ## Next step
 
-After approval, P-10 goes into the product doc and the conclusion into docs/architecture/prototype/ and the task stops.
+The owner's sign-off. After that the rest of the product doc: sects and characters, places, realms and the other screens (product-design).
